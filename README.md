@@ -8,14 +8,14 @@ My rice for gnome is a tiling window manager with Adwaitaru red icons (from http
 ### Extensions
 
 Enable these extensions:
-Mosaic
-Blur my shell
-Dash to dock
-User Themes (for the Tokyonight theme)
-Arcmenu
-Clipboard histrory
-USB and PD monitor
-User avatar in quick settings
+Mosaic, 
+Blur my shell, 
+Dash to dock, 
+User Themes (for the Tokyonight theme), 
+Arcmenu, 
+Clipboard histrory, 
+USB and PD monitor, 
+User avatar in quick settings, 
 
 ### Cursor
 
